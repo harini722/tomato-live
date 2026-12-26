@@ -1,0 +1,8 @@
+{
+  "name": "tomato-live",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "start": "node src/server.js", "dev": "node --watch --env-file=.env src/server.js" },
+  "dependencies": { "express": "^4.21.2", "jsonwebtoken": "^9.0.2" },
+  "engines": { "node": ">=20.6" }
+}

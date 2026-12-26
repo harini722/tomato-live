@@ -1,0 +1,108 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Tomato Live",
+  "version": "0.1.0"
+ },
+ "paths": {
+  "/api/auth/admin": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/eval/actors": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/orders": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/orders/{id}": {
+   "get": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/orders/{id}/status": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/orders/{id}/track": {
+   "get": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/riders/{id}/location": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/riders/{id}/offers": {
+   "get": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/riders/{id}/offers/{offerId}/accept": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/payments/webhook": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  },
+  "/api/support/ask": {
+   "post": {
+    "responses": {
+     "default": {
+      "description": "JSON"
+     }
+    }
+   }
+  }
+ }
+}
