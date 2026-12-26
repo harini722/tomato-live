@@ -15,4 +15,6 @@ Not done: database, separate queue, race tests, simulator.
 Created by POST /api/eval/actors. Admin: POST /api/auth/admin.
 
 ## AI usage log
-- Claude generated the project skeleton, backend source code, smoke test and docs.
+- Claude (AI) wrote the initial backend code, smoke test and docs.
+- I pushed the code to GitHub and deployed it on Render.
+
